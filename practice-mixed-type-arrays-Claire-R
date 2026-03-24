@@ -1,0 +1,8 @@
+let profile = ["CReilly", 29, true, "Missouri", ["painting", "baking"]];
+
+console.log(profile[0]); // outputs: CReilly
+console.log(profile[4][1]); // outputs: baking
+
+profile[1]=30; //update age to 30
+profile[4][2] = "reading"; //adds reading to the hobbies array
+console.log(profile);
